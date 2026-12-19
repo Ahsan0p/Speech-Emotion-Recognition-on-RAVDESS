@@ -1,0 +1,7 @@
+@"
+datasets/
+outputs/cache/
+__pycache__/
+*.pyc
+.idea/
+"@ | Out-File -Encoding ascii .gitignore

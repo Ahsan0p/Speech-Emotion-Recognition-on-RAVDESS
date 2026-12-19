@@ -1,0 +1,22 @@
+Model,true,predicted_as,rate
+NB (PCA),calm,neutral,0.219
+NB (PCA),sad,disgust,0.214
+NB (PCA),disgust,angry,0.161
+SVM (MI-200),calm,sad,0.255
+SVM (MI-200),neutral,sad,0.24
+SVM (MI-200),disgust,angry,0.177
+SVM (all feats),neutral,sad,0.229
+SVM (all feats),calm,sad,0.198
+SVM (all feats),fearful,sad,0.167
+RF,fearful,angry,0.24
+RF,happy,angry,0.229
+RF,sad,calm,0.224
+XGBoost,neutral,sad,0.208
+XGBoost,happy,angry,0.198
+XGBoost,disgust,angry,0.182
+CNN-BiLSTM,sad,disgust,0.234
+CNN-BiLSTM,happy,fearful,0.208
+CNN-BiLSTM,fearful,angry,0.172
+WavLM+LR,sad,calm,0.141
+WavLM+LR,sad,fearful,0.13
+WavLM+LR,fearful,sad,0.104

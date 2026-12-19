@@ -1,0 +1,7 @@
+Ablation,Model,Baseline F1,Ablated F1,Diff,n,Wilcoxon p
+No augmentation,NB (PCA),0.429,0.431,+0.002,18,0.899
+No augmentation,SVM (MI-200),0.518,0.516,-0.002,18,0.799
+No augmentation,RF,0.460,0.468,+0.008,18,0.393
+MFCC-only features,SVM (MI-200),0.518,0.514,-0.004,18,0.932
+MFCC-only features,RF,0.460,0.443,-0.016,18,0.119
+No feature selection,SVM (MI-200),0.518,0.547,+0.029,18,0.006

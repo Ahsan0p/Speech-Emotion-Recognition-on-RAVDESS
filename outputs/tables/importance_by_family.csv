@@ -1,0 +1,11 @@
+family,RF,XGBoost
+mfcc,30.6,31.3
+dmfcc,23.39,23.99
+ddmfcc,21.17,21.93
+chroma,7.47,8.98
+contrast,6.65,6.88
+rms,6.15,2.41
+zcr,1.29,1.1
+bandwidth,1.17,1.44
+centroid,1.05,0.91
+rolloff,1.05,1.07

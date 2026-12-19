@@ -1,0 +1,8 @@
+{
+  "platform": "Windows-10-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 142 Stepping 12, GenuineIntel",
+  "cpu_count": 8,
+  "torch_threads": 4,
+  "n_clips": 100,
+  "batch_size": 1
+}

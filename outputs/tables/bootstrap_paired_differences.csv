@@ -1,0 +1,13 @@
+a,b,metric,diff(a-b),95% CI,excludes_0
+WavLM+LR,SVM (all feats),UAR,0.218,"[0.180, 0.255]",True
+WavLM+LR,SVM (all feats),Macro-F1,0.213,"[0.175, 0.250]",True
+SVM (all feats),XGBoost,UAR,0.024,"[-0.001, 0.047]",False
+SVM (all feats),XGBoost,Macro-F1,0.029,"[0.007, 0.050]",True
+SVM (all feats),SVM (MI-200),UAR,0.02,"[-0.010, 0.048]",False
+SVM (all feats),SVM (MI-200),Macro-F1,0.016,"[-0.013, 0.043]",False
+SVM (all feats),CNN-BiLSTM,UAR,0.053,"[0.010, 0.096]",True
+SVM (all feats),CNN-BiLSTM,Macro-F1,0.075,"[0.033, 0.119]",True
+XGBoost,CNN-BiLSTM,UAR,0.029,"[-0.018, 0.074]",False
+XGBoost,CNN-BiLSTM,Macro-F1,0.046,"[-0.001, 0.093]",False
+WavLM+LR,CNN-BiLSTM,UAR,0.271,"[0.232, 0.311]",True
+WavLM+LR,CNN-BiLSTM,Macro-F1,0.288,"[0.246, 0.330]",True
